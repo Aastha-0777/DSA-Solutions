@@ -1,0 +1,22 @@
+/**
+ * Definition for a binary tree node.
+ * struct TreeNode {
+ *     int val;
+ *     struct TreeNode *left;
+ *     struct TreeNode *right;
+ * };
+ */
+bool check(struct TreeNode* root, int target) {
+    if (root == NULL) {
+        return true;
+    } else if (root->val != target) {
+        return false;
+    } else {
+        return check(root->left, target) && check(root->right, target);
+    }
+}
+
+bool isUnivalTree(struct TreeNode* root) {
+    int target = root->val;
+    return check(root, target);
+}
