@@ -17,6 +17,6 @@ bool check(struct TreeNode* root, int target) {
 }
 
 bool isUnivalTree(struct TreeNode* root) {
-    int target = root->val;
-    return check(root, target);
+    if(root == NULL) return NULL;
+    return check(root, root->val);
 }
