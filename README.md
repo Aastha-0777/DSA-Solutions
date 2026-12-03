@@ -245,4 +245,8 @@ I share weekly progress and breakdowns of individual problems on [LinkedIn](http
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Aastha-0777/DSA-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Aastha-0777/DSA-Solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
